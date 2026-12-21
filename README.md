@@ -15,7 +15,7 @@
 - 🌱 I'm also exploring **Git & GitHub** and how technology can improve healthcare
 - 🤝 I'm looking to collaborate on beginner-friendly projects
 - 💬 Ask me about anything I've learned, I'm happy to share and learn together
-
+- 📫 Feel free to reach me on [LinkedIn](https://www.linkedin.com/in/rama-olaimi-a514343a9)
 <br clear="right"/>
 
 ---
