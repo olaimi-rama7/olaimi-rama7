@@ -1,4 +1,4 @@
-# Hey 👋, I'm Rama Olaimi!
+<h1 align="center">Hey 👋, I'm Rama Olaimi!</h1>
 
 🎓 Health Information Systems student at Al al-Bayt University  
 💡 Passionate about technology, data, and healthcare
