@@ -1,19 +1,22 @@
 # Hey 👋, I'm Rama Olaimi!
 
+<img align="right" width="350" src="coding.svg" alt="coding and healthcare illustration">
+
 🎓 Health Information Systems student at Al al-Bayt University
 💡 Passionate about technology, data, and healthcare
 
----
+&nbsp;
 
 ## 🙋‍♀️ More About Me
 
 - 🎓 I'm studying **Health Information Systems** at **Al al-Bayt University**
-- 📚 I've completed my first course with **Dr. [Abu Hudhud]** and I'm excited to keep going
-- 💻 I'm currently learning **C++** and **web development (HTML, CSS, JavaScript)**
-- 🌱 I'm also exploring **Git & GitHub** and how technology improves healthcare
+- 📚 I've completed my first course with **Dr. Abu Hudhud** and I'm excited to keep going
+- 💻 I know **C++** and I'm learning **web development** (HTML, CSS, JavaScript)
+- 🌱 I'm also exploring **Git & GitHub** and how technology can improve healthcare
 - 🤝 I'm looking to collaborate on beginner-friendly projects
 - 💬 Ask me about anything I've learned, I'm happy to share and learn together
-- 📫 Feel free to reach me on [LinkedIn](https://www.linkedin.com/in/YOUR-LINK)
+
+<br clear="right"/>
 
 ---
 
